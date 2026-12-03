@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Psychologie des habitudes durables et journal de suivi quotidien | Camille Laurent</title>
+  <meta name="description" content="Méthode simple pour observer ses habitudes quotidiennes, tenir un carnet de suivi sur papier et ancrer durablement de meilleurs repères de sommeil et de calme.">
+  <meta name="robots" content="index, follow">
+  <meta name="author" content="Camille Laurent">
+  <link rel="canonical" href="https://claurent-web74.onrender.com/">
+  <style>
+    :root {
+      --creme: #faf7f5;
+      --panneau: #ffffff;
+      --prune: #4a2c40;
+      --sauge: #3d6b59;
+      --encre: #231f22;
+      --doux: #5c5359;
+      --trait: #e1d8de;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--creme);
+      color: var(--encre);
+      font-family: "Lucida Sans Unicode", "Lucida Grande", Geneva, sans-serif;
+      font-size: 15px;
+      line-height: 1.7;
+    }
+    .banniere-haut {
+      background: var(--panneau);
+      border-bottom: 3px solid var(--prune);
+      padding: 1.5rem 1.25rem;
+    }
+    .banniere-interne {
+      max-width: 960px;
+      margin: 0 auto;
+    }
+    .etiquette-theme {
+      font-size: 0.78rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.07em;
+      color: var(--sauge);
+    }
+    h1, h2, h3 {
+      font-family: "Palatino Linotype", "Book Antiqua", Palatino, Georgia, serif;
+      color: var(--prune);
+    }
+    .banniere-interne h1 {
+      margin: 0.4rem 0 0.45rem;
+      font-size: 1.88rem;
+      line-height: 1.24;
+    }
+    .sous-ligne {
+      margin: 0;
+      font-size: 0.9rem;
+      color: var(--doux);
+    }
+    .journal-layout {
+      max-width: 960px;
+      margin: 1.8rem auto 2.6rem;
+      padding: 0 1.25rem;
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) 245px;
+      gap: 1.4rem;
+      align-items: start;
+    }
+    @media (max-width: 780px) {
+      .journal-layout {
+        grid-template-columns: 1fr;
+      }
+    }
+    article.corps-journal {
+      background: var(--panneau);
+      border: 1px solid var(--trait);
+      padding: 1.85rem 2rem;
+    }
+    @media (max-width: 600px) {
+      article.corps-journal {
+        padding: 1.35rem 1.1rem;
+      }
+    }
+    article.corps-journal h2 {
+      margin: 1.75rem 0 0.65rem;
+      font-size: 1.28rem;
+    }
+    article.corps-journal h2:first-child {
+      margin-top: 0;
+    }
+    ol.etapes-suivi {
+      list-style: none;
+      padding: 0;
+      margin: 1rem 0 1.4rem;
+      counter-reset: etape;
+    }
+    ol.etapes-suivi li {
+      counter-increment: etape;
+      position: relative;
+      padding-left: 2.3rem;
+      margin-bottom: 0.85rem;
+    }
+    ol.etapes-suivi li::before {
+      content: counter(etape);
+      position: absolute;
+      left: 0;
+      top: 0.15rem;
+      width: 1.55rem;
+      height: 1.55rem;
+      border-radius: 50%;
+      background: var(--sauge);
+      color: #ffffff;
+      font-size: 0.82rem;
+      font-weight: 700;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+    }
+    table.table-suivi {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 1.1rem 0 1.35rem;
+      font-size: 0.88rem;
+    }
+    table.table-suivi th,
+    table.table-suivi td {
+      border: 1px solid var(--trait);
+      padding: 0.55rem 0.65rem;
+      text-align: left;
+    }
+    table.table-suivi th {
+      background: #f3edf1;
+      color: var(--prune);
+    }
+    aside.colonne-reperes {
+      background: var(--panneau);
+      border: 1px solid var(--trait);
+      border-top: 4px solid var(--sauge);
+      padding: 1.25rem;
+      font-size: 0.88rem;
+      color: var(--doux);
+    }
+    aside.colonne-reperes h2 {
+      margin: 0 0 0.6rem;
+      font-size: 1.05rem;
+    }
+    aside.colonne-reperes ul {
+      padding-left: 1.05rem;
+      margin: 0 0 1rem;
+    }
+    aside.colonne-reperes li {
+      margin-bottom: 0.45rem;
+    }
+    footer.pied-journal {
+      max-width: 960px;
+      margin: 0 auto 2.5rem;
+      padding: 0 1.25rem;
+      font-size: 0.82rem;
+      color: var(--doux);
+    }
+    a {
+      color: var(--sauge);
+      font-weight: 700;
+    }
+  </style>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Psychologie des habitudes durables et journal de suivi quotidien",
+    "description": "Présentation pratique des mécanismes d'ancrage d'une habitude quotidienne et d'un modèle simple de carnet d'observation sur sept jours.",
+    "inLanguage": "fr-FR",
+    "datePublished": "2026-12-03",
+    "dateModified": "2026-12-03",
+    "author": {
+      "@type": "Person",
+      "name": "Camille Laurent",
+      "homeLocation": {
+        "@type": "Place",
+        "name": "Lyon, France"
+      }
+    }
+  }
+  </script>
+</head>
+<body>
+  <header class="banniere-haut">
+    <div class="banniere-interne">
+      <div class="etiquette-theme">Carnet d'habitudes et suivi quotidien | Lyon, France | 2026-12-03</div>
+      <h1>Psychologie des habitudes durables et journal de suivi quotidien</h1>
+      <p class="sous-ligne">Par Camille Laurent : observer avant d'ajuster pour construire des routines de bien-être réalistes.</p>
+    </div>
+  </header>
+
+  <div class="journal-layout">
+    <main>
+      <article class="corps-journal">
+        <h2>1. Pourquoi les changements graduels tiennent mieux</h2>
+        <p>Vouloir transformer simultanément son heure de coucher, son rythme de pauses et son usage des écrans conduit presque toujours à un abandon rapide. Dans la vie courante, une habitude s'installe lorsqu'un déclencheur précis (fermer l'ordinateur, finir le dîner) entraîne un geste simple, répétable même lors des semaines chargées.</p>
+        <p>Les synthèses publiées par <a href="https://www.santepubliquefrance.fr/les-enjeux-de-sante/sommeil" rel="noopener noreferrer">Santé publique France sur le sommeil</a> et par le <a href="https://www.inserm.fr/dossier/sommeil/" rel="noopener noreferrer">dossier Sommeil de l'Inserm</a> montrent que la régularité globale du mode de vie compte davantage que des efforts isolés.</p>
+
+        <h2>2. Quatre étapes pour tenir un carnet d'observation</h2>
+        <p>L'Assurance Maladie recommande elle aussi sur <a href="https://www.ameli.fr/assure/sante/themes/troubles-sommeil/mieux-dormir-age-adulte" rel="noopener noreferrer">ameli.fr</a> de noter ses horaires sur un agenda afin de repérer ses propres rythmes. Voici une trame minimaliste sur papier :</p>
+        <ol class="etapes-suivi">
+          <li><strong>Choisir un seul indicateur prioritaire :</strong> par exemple l'heure de coupure des écrans ou la pause de respiration de fin de matinée.</li>
+          <li><strong>Noter des faits simples sans jugement :</strong> consigner l'heure réelle et le niveau d'énergie ressenti en une phrase courte.</li>
+          <li><strong>Relier le geste à un repère fixe :</strong> associer le carnet à un moment stable, comme le petit-déjeuner ou la mise en charge du téléphone.</li>
+          <li><strong>Faire le bilan après sept jours :</strong> identifier ce qui a facilité la régularité et ajuster le contexte plutôt que de viser la perfection.</li>
+        </ol>
+
+        <h2>3. Exemple de grille de suivi hebdomadaire</h2>
+        <p>L'intérêt d'une grille épurée est de rester lisible en trente secondes chaque soir. Plutôt que de noter des scores chiffrés arbitraires, on relève trois repères observables qui permettent de relier concrètement l'organisation de la journée au confort ressenti au réveil.</p>
+        <table class="table-suivi">
+          <thead>
+            <tr>
+              <th>Indicateur observé</th>
+              <th>Repère cible</th>
+              <th>Notes de contexte</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Heure de lever</td>
+              <td>Régulière (+/- 30 min)</td>
+              <td>Lumière naturelle captée dans les 30 minutes</td>
+            </tr>
+            <tr>
+              <td>Pause respiratoire</td>
+              <td>3 à 5 min hors écran</td>
+              <td>Moment le plus facile à tenir dans la journée</td>
+            </tr>
+            <tr>
+              <td>Coupure numérique</td>
+              <td>60 min avant coucher</td>
+              <td>Téléphone posé hors de la chambre</td>
+            </tr>
+          </tbody>
+        </table>
+        <p>En fin de semaine, relire ces quelques lignes met en lumière les obstacles réels (réunions tardives, bruit extérieur, fatigue accumulée) afin d'ajuster son environnement sans culpabilité inutile.</p>
+      </article>
+    </main>
+
+    <aside class="colonne-reperes">
+      <h2>Repères clés</h2>
+      <ul>
+        <li>Un seul changement mesurable par période de 14 jours.</li>
+        <li>Carnet papier privilégié pour éviter de rallumer un écran le soir.</li>
+        <li>Observation factuelle des horaires et de l'environnement.</li>
+      </ul>
+      <h2>À propos</h2>
+      <p><strong>Camille Laurent</strong> observe et documente à Lyon les routines de bien-être, le sommeil et les habitudes quotidiennes. Ces notes sont informatives et ne remplacent pas un avis médical.</p>
+    </aside>
+  </div>
+
+  <footer class="pied-journal">
+    Camille Laurent | Lyon, France | Carnet indépendant d'observation des habitudes (2026-12-03)
+  </footer>
+</body>
+</html>
